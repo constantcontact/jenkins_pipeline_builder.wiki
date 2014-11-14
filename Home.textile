@@ -1,0 +1,29 @@
+h4. Note: This wiki is a work in progress.
+
+Setting up to use jenkins_api_client (login.yml)
+
+Creating a job yaml file
+* Types
+* Using Extensions
+** Builders
+** Wrappers
+** Triggers
+** Publishers
+** Job Attributes
+
+Creating a project file
+* Defaults
+* Overriding vars
+* External templates
+
+Creating views
+
+Writing Extensions
+* Extensions folder
+* Pull Requests
+* Versioning Extensions
+
+Generate command
+* pipeline
+* pull_request
+* introspection
