@@ -18,7 +18,7 @@ Creating a project file
 
 Creating views
 
-Writing Extensions
+"Writing Extensions":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Writing-Extensions
 * Extensions folder
 * Pull Requests
 * Versioning Extensions
