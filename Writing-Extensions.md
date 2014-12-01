@@ -22,6 +22,33 @@ wrapper do
 end
 ```
 
+Here's the same wrapper supporting multiple versions of the plugin with different xml (this is a fake example).
+
+```ruby
+wrapper do
+  name :ansicolor
+  plugin_id 'ansicolor'
+  announced false
+  jenkins_name 'Color ANSI Console Output'
+  description 'This plugin adds support for ANSI escape sequences, including color, to Console Output.'
+  version '0' do
+    parameters false
+    xml do |_|
+      send('hudson.plugins.ansicolor.AnsiColorBuildWrapper') do
+        colorMapName 'xterm'
+      end
+    end
+  end
+  version '2.0' do
+    parameters false
+    xml do |_|
+      newKey do
+        colorMapName 'xterm'
+      end
+    end
+  end
+end
+```
 The name, plugin_id and xml keywords are required. The rest are optional. The keywords available are below:
 
 * name: the name of the key in yaml or json
