@@ -10,6 +10,7 @@ Creating a job yaml file
 ** Triggers
 ** Publishers
 ** Job Attributes
+** Conditional Blocks
 
 Creating a project file
 * Defaults
