@@ -1,4 +1,8 @@
 ## YAML Reference for a Job (Incomplete)
+
+NOTE: The *promoted_builds* plugin is not fully implemented. This plugin just helps you point to the jobs that you have in order to promote your build.
+You need to manually create your promotion rules. Using this plugin will help you regenerate your jobs without breaking your manual promotion jobs.
+
 ```yaml
 - job:
     name: nameStr # Name of your Job
