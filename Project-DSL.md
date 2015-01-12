@@ -6,8 +6,6 @@
     jobs:
       - Job1
       - Job2
-          param1: value1
-      - JobTemplate1
 ```
 
 ### Default Settings Section
