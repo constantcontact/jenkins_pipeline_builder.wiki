@@ -12,7 +12,7 @@
 
 ### Default Settings Section
 
-The defaults section mimics behavior of [jenkins-job-builder Defaults](http://ci.openstack.org/jenkins-job-builder/configuration.html#defaults)
+The defaults section mimics behavior of [jenkins-job-builder Defaults](http://ci.openstack.org/jenkins-job-builder/configuration.html#defaults).
 If a set of Defaults is specified with the name global, that will be used by all Job (and Job Template) definitions.
 
 ```yaml
