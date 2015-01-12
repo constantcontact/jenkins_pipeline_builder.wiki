@@ -12,8 +12,8 @@ Creating a job yaml file
 ** Job Attributes
 ** Conditional Blocks
 
-Creating a project file
-* Defaults
+"Creating a project file":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL
+* "Defaults":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL#default-settings-section
 * Overriding vars
 * External templates
 
@@ -21,10 +21,10 @@ Creating views
 
 "Writing Extensions":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Writing-Extensions
 * Extensions folder
-* Pull Requests
+* "Pull Requests":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pull-Request-Generators
 * Versioning Extensions
 
-Generate command
+"Generate command":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage#basic-usage
 * "pipeline":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pipeline-Generators
 * "pull_request":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pull-Request-Generators
 * introspection
