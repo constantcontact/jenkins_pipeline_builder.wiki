@@ -2,7 +2,7 @@ h4. Note: This wiki is a work in progress.
 
 Setting up to use jenkins_api_client (login.yml)
 
-Creating a job yaml file
+"Creating a job yaml file":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Creating-a-job-YAML-file
 * Types
 * Using Extensions
 ** Builders
