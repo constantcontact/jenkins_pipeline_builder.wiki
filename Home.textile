@@ -26,5 +26,5 @@ Creating views
 
 Generate command
 * pipeline
-* pull_request
+* [pull_request](https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pull-Request-Generators)
 * introspection
