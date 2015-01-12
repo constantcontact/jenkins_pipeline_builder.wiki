@@ -28,3 +28,8 @@ You can also use {{pull_request_number}} to get just the number of the PR inside
             generate -v || gem install jenkins_pipeline_builder
             generate pipeline pull_request pipeline/ {{name}}
 ```
+
+PR Jobs can also be generated manually:
+```bash
+generate pipeline -c config/login.yaml pull_request pipeline/
+```
