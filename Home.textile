@@ -25,6 +25,6 @@ Creating views
 * Versioning Extensions
 
 Generate command
-* pipeline
+* "pipeline":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pipeline-Generators
 * "pull_request":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Pull-Request-Generators
 * introspection
