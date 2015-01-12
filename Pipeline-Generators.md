@@ -1,4 +1,4 @@
-This job is responsible for creating the pipeline and updating any jobs with changes in their DSL.  Please note that the generator job can have issues regenerating itself, because the changes will not be run until another run takes place.
+This job is responsible for creating the pipeline and updating any jobs with changes in their DSL.
 
 ```yaml
 - job:
