@@ -6,6 +6,7 @@
     jobs:
       - Job1
       - Job2
+          param1: value1 # pass value1 as param to Job2
 ```
 
 ### Default Settings Section
