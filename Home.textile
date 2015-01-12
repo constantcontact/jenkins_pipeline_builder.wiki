@@ -17,7 +17,7 @@ h4. Note: This wiki is a work in progress.
 "Creating a project file":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL
 * "Defaults":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL#default-settings-section
 * Overriding vars
-* External templates
+* "External templates":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Templates
 
 Creating views
 
