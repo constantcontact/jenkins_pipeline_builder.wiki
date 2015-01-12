@@ -1,0 +1,3 @@
+An example job can be found here (todo add link to examples/).  This example demonstrates a simple job with several phases, a generator, and a pipeline that wraps all of these jobs.
+
+This example is a good starting point to build more complex jobs.  However, some changes to project.yaml and the Pipeline-Generator jobs are necessary to get the job to run outside of the jenkins_pipeline_builder repo due to path issues.
