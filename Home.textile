@@ -1,6 +1,8 @@
 h4. Note: This wiki is a work in progress.
 
-Setting up to use jenkins_api_client (login.yml)
+"Installation":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage
+
+"Setting up to use jenkins_api_client (login.yml)":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage#authentication
 
 "Creating a job yaml file":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Creating-a-job-YAML-file
 * Types
