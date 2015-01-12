@@ -6,19 +6,14 @@ Project.yaml
 - defaults:
     name: global
     description: DB Pipeline tooling
-    git_repo: git@github.roving.com:devops/DBPipeline.git
+    git_repo: git@github.com:foo/bar.git
     git_branch: master
     excluded_user: buildmaster
-    hipchat_room: CD Builds
-    hipchat_auth_token: f3e98ed54605b36f56dd2c562e3775
     discard_days: '30'
     discard_number: '100'
-    maven_name: 'tools-maven-3.0.3'
-    hipchat_jenkins_url: 'https://cd-jenkins.ad.prodcc.net/'
 
 - project:
     name: 'PushTest'
-    hipchat_jenkins_url: 'https://cd-jenkins.ad.prodcc.net/'
     jobs:
         - '{{name}}-build':
             use: true
