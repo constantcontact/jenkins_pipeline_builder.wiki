@@ -1,6 +1,7 @@
 ### Pull Request Generator
 
-The pull request generator will generate pipelines for pull requests that are noticed on your repo. It will also remove old pipelines from Jenkins if the pull_request is closed.
+The pull request generator will generate pipelines for pull requests that are noticed on your repo. It will also remove old pipelines from Jenkins if the pull_request is closed.  Note that jobs declared in the pull_request_generator job must also be added to the project.yaml, just like any other job.
+
 If you need to modify job parameters please just specify that in the jobs section like the example below.
 
 When running a project through this module, the project {{name}} is appended with "-PR##" where ## is the number of the pull request.
@@ -15,11 +16,11 @@ You can also use {{pull_request_number}} to get just the number of the PR inside
     git_repo: 'jenkins_pipeline_builder'
     git_org: 'constantcontact'
     jobs:
-      - '{{name}}-Job1':
+      - '{{name}}-Job1': # declare in project.yaml also
           publishers:
             - downstream:
                 project: '{{name}}-Job2'
-      - '{{name}}-Job2':
+      - '{{name}}-Job2': # declare in project.yaml also
           discard_old:
             number: '100'
       - '{{name}}-Job3'
