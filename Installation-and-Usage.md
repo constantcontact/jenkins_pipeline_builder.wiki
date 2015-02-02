@@ -53,7 +53,10 @@ in a config file (ex: config.login.yml)
 
 Now you ready to bootstrap a pipeline:
 
-    generate pipeline -c config/login.yml bootstrap ./pipeline
+    # load all files in the pipeline folder
+    generate pipeline -c config/login.yml bootstrap ./pipeline 
+    # load only the project.yml file (presumably that loads a remote dependency that has the jobs needed)
+    generate pipeline -c config/login.yml bootstrap ./pipeline/project.yml
 
 NOTE: you can run the pipeline in NOOP (debug-only) mode by addind -d parameter, like:
     generate pipeline -d -c config/login.yml bootstrap ./pipeline
