@@ -21,7 +21,7 @@ When using the gem there are a few things you need to know. There are two main t
 ** Conditional Blocks
 
 "Creating a project file":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL
-* "Defaults":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Project-DSL#default-settings-section
+* "Defaults":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Defaults
 * Overriding vars
 * "External templates":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Templates
 
