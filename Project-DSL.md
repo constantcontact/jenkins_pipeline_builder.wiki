@@ -2,12 +2,29 @@ Projects are the skeleton of your pipeline. Each project sets some values and th
 
 The name variable in a project works like any other variable, but it is also used to specify a single project when running the generator.
 
+##### Overriding variables
+There are three levels of priority for variable resolution. Job specific variables take priority over project specific variables which take priority over default values.
+
 ### Project DSL
 ```yaml
+- defaults:
+    my_var: 'default'
 - project:
-    name: Your project name
+    name: 'Project 1'
+    my_var: 'project1'
     jobs:
-      - Job1
-      - Job2
-          param1: value1 # pass value1 as param to Job2
+      - '{{name}}-Job1'
+      - '{{name}}-Job2':
+          my_var: 'Job2'
+- project:
+    name: 'Project 2'
+    jobs:
+      - '{{name}}-Job1'
+      - '{{name}}-Job2'
 ```
+In the example yaml above there are two projects each with two jobs. If we ran the generator on both projects we would create the following four jobs.
+
+* 'Project 1-Job1' with my_var equal to 'project1'
+* 'Project 1-Job2' with my_var equal to 'Job2'
+* 'Project 2-Job1' with my_var equal to 'default'
+* 'Project 1-Job1' with my_var equal to 'default'
