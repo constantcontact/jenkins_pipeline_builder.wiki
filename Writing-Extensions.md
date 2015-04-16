@@ -49,6 +49,9 @@ wrapper do
   end
 end
 ```
+
+All of the plugins that are supported by default are added using the same methods here. You can view them [here](https://github.com/constantcontact/jenkins_pipeline_builder/tree/master/lib/jenkins_pipeline_builder/extensions).
+
 The name, plugin_id and xml keywords are required. The rest are optional. The keywords available are below:
 
 * name: the name of the key in yaml or json
