@@ -6,7 +6,7 @@ The jenkins_pipeline_builder gem is designed to help you build jenkins jobs from
 
 When using the gem there are a few things you need to know. There are two main types of files: project and job files. A project file sets everything up. It declares any dependencies, sets the default values and then lists the jobs that are part of that project. A project file can declare multiple projects that all share the same defaults and dependencies. At its simplest, a job file defines a single job. However, if you have a number of similar jobs (perhaps they run the same commands on different repos, or run at different times) then a single job file can specify both through the use of variables.
 
-"Installation":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage
+"Installation and Usage":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage
 
 "Setting up to use jenkins_api_client (login.yml)":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage#authentication
 
