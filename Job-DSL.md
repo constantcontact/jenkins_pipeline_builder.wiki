@@ -46,7 +46,17 @@ You need to manually create your promotion rules. Using this plugin will help yo
       - 'Prod Promotion'
     hipchat:
       room: room name here
+      # If using hipchat plug version < 0.1.9      
       start-notify: true
+      # If version > 0.1.9
+      notifySuccess: true # Default value is false
+      notifyAborted: true # Default value is false
+      notifyNotBuilt: false # Default value is false
+      notifyUnstable: false # Default value is false
+      notifyFailure: true # Default value is false
+      notifyBackToNormal: false # Default value is false
+      startJobMessage: '' # Leaving blank results in '$JOB_NAME #$BUILD_NUMBER $STATUS ($CHANGES_OR_CAUSE) (<a href="$URL">Open</a>)'
+      completeJobMessage: '' # Leaving blank results in '$JOB_NAME #$BUILD_NUMBER $STATUS after $DURATION (<a href="$URL">Open</a>)'
     priority: # Optional
         use_priority: true # true OR false
         job_priority: 1 # Default value is -1
