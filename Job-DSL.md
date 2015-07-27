@@ -46,7 +46,7 @@ You need to manually create your promotion rules. Using this plugin will help yo
       - 'Prod Promotion'
     hipchat:
       room: room name here
-      # If using hipchat plug version < 0.1.9      
+      # If using hipchat plugin version < 0.1.9      
       start-notify: true
       # If version > 0.1.9
       notifySuccess: true # Default value is false
