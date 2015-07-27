@@ -54,8 +54,8 @@ You need to manually create your promotion rules. Using this plugin will help yo
       unstable_notify: false # Default value is false
       failure_notify: true # Default value is false
       normal_notify: false # Default value is false
-      start_message: '' # Default value is $JOB_NAME #$BUILD_NUMBER $STATUS ($CHANGES_OR_CAUSE) (<a href="$URL">Open</a>)'
-      complete_message: '' # Default value is '$JOB_NAME #$BUILD_NUMBER $STATUS after $DURATION (<a href="$URL">Open</a>)'
+      start_message: '' # Blank results in: '$JOB_NAME #$BUILD_NUMBER $STATUS ($CHANGES_OR_CAUSE) (<a href="$URL">Open</a>)'
+      complete_message: '' # Blank results in: '$JOB_NAME #$BUILD_NUMBER $STATUS after $DURATION (<a href="$URL">Open</a>)'
     priority: # Optional
         use_priority: true # true OR false
         job_priority: 1 # Default value is -1
