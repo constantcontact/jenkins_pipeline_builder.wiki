@@ -58,7 +58,9 @@ Now you ready to bootstrap a pipeline:
     # load only the project.yml file (presumably that loads a remote dependency that has the jobs needed)
     generate pipeline -c config/login.yml bootstrap ./pipeline/project.yml
 
-NOTE: you can run the pipeline in NOOP (debug-only) mode by addind -d parameter, like:
+### Local Debugging
+You can run the pipeline in NOOP (debug-only) mode by addind -d parameter, like:
+    
     generate pipeline -d -c config/login.yml bootstrap ./pipeline
 
 The command comes with fairly extensive help. For example you can list all of the registered extension types with `generate list` and a list of all extensions of a type with `generate list type`
