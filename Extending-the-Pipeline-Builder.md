@@ -105,6 +105,7 @@ A number of the DSL options rely on Jenkins plugins, including:
 * throttle - "Throttle Concurrent Builds Plug-in"
 * timestamp - "Timestamper"
 * groovy_postbuild - "Groovy Postbuild"
+* performance_plugin - "JMeter Performance Plugin"
 
 Just about every plugin above can be installed through Jenkins (Manage Jenkins > Manage Plugins > Available)
 
