@@ -1,4 +1,4 @@
-Projects are the skeleton of your pipeline. Each project sets some values and then declares which jobs are included. It is common to store all of your projects in a single file, but you can store them in as many files as you want. Because you can/override variables in projects you can have a different project for different environments. Each project would provide the environment variable and anything else that's custom to that environment, but likely include the same jobs.
+Projects are the skeleton of your pipeline. Each project sets some values and then declares which jobs, views, and promotions are included. It is common to store all of your projects in a single file, but you can store them in as many files as you want. Because you can/override variables in projects you can have a different project for different environments. Each project would provide the environment variable and anything else that's custom to that environment, but likely include the same jobs.
 
 The name variable in a project works like any other variable, but it is also used to specify a single project when running the generator.
 
@@ -18,6 +18,11 @@ The name variable in a project works like any other variable, but it is also use
     jobs:
       - '{{name}}-Job1'
       - '{{name}}-Job2'
+    views:
+      - '{{name}}-View}'
+    promotions:
+      - '{{name}} Prod Promotion'
+      - '{{name}} Stage Promotion'
 ```
 ##### Overriding variables
 There are three levels of priority for variable resolution. Job specific variables take priority over project specific variables which take priority over default values.
