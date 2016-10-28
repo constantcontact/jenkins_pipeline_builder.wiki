@@ -11,8 +11,7 @@ When using the gem there are a few things you need to know. There are two main t
 "Setting up to use jenkins_api_client (login.yml)":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Installation-and-Usage#authentication
 
 "Example YAML Pipeline":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Example-Job
-* Types
-* Using Extensions:https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Job-and-Promotion-DSL
+* "Extension types":https://github.com/constantcontact/jenkins_pipeline_builder/wiki/Job-and-Promotion-DSL
 ** For Jobs and Promotions:
 *** Job Attributes (`job_attribute`)
 *** Conditional Blocks
